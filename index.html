@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burricool Academy | Excellence in Gwagwalada, Abuja</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4A017;
+            --black: #000000;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        .bg-gold { background-color: var(--gold); }
+        .text-gold { color: var(--gold); }
+        .border-gold { border-color: var(--gold); }
+        .btn-gold {
+            background-color: var(--gold);
+            color: #000;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+        .btn-gold:hover {
+            background-color: #b88a14;
+            transform: translateY(-2px);
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65));
+        }
+        .sticky-nav {
+            backdrop-filter: blur(10px);
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 scroll-smooth">
+
+    <nav class="fixed w-full z-50 sticky-nav border-b border-gold/30 text-white py-4 px-6 md:px-16 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <div class="w-10 h-10 bg-gold rounded-sm flex items-center justify-center">
+                <span class="text-black font-bold text-xl">B</span>
+            </div>
+            <span class="text-xl font-bold tracking-tight uppercase">Burricool <span class="text-gold">Academy</span></span>
+        </div>
+        <div class="hidden md:flex space-x-10 text-sm font-semibold uppercase tracking-widest">
+            <a href="#about" class="hover:text-gold transition">About</a>
+            <a href="#programs" class="hover:text-gold transition">Programs</a>
+            <a href="#admissions" class="hover:text-gold transition">Admissions</a>
+            <a href="#contact" class="hover:text-gold transition">Contact</a>
+        </div>
+        <a href="#admissions" class="btn-gold px-6 py-2 rounded-sm text-xs uppercase tracking-widest">Apply Now</a>
+    </nav>
+
+    <header class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1541339907198-e08756ebafe3?auto=format&fit=crop&q=80&w=2000');">
+        <div class="absolute inset-0 hero-gradient"></div>
+        <div class="relative z-10 text-center text-white px-6 max-w-5xl">
+            <h1 class="text-5xl md:text-7xl mb-6 leading-tight">Empowering Future Leaders in <span class="text-gold italic">Gwagwalada, Abuja.</span></h1>
+            <p class="text-lg md:text-xl mb-10 font-light max-w-2xl mx-auto text-gray-200">
+                At Burricool Academy, we blend academic rigor with character development to prepare students for a changing global landscape.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-5">
+                <a href="#admissions" class="btn-gold px-10 py-4 rounded-sm">APPLY FOR 2026/27</a>
+                <a href="#about" class="bg-white/10 backdrop-blur-md border border-white/30 px-10 py-4 rounded-sm hover:bg-white hover:text-black transition">LEARN MORE</a>
+                <a href="#" class="bg-transparent border border-gold px-10 py-4 rounded-sm text-gold hover:bg-gold hover:text-black transition uppercase text-sm tracking-widest font-bold">Virtual Tour</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 px-6 md:px-24">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h4 class="text-gold font-bold uppercase tracking-widest mb-4">Our Foundation</h4>
+                <h2 class="text-4xl md:text-5xl mb-8">Nurturing Excellence in the Heart of the FCT.</h2>
+                <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                    Burricool Academy, a subsidiary of <strong>Burricool Development</strong>, was established to bridge the gap between traditional Nigerian values and modern educational standards. 
+                </p>
+                <p class="text-gray-600 mb-8">
+                    Based in Gwagwalada, we serve a vibrant community of learners, focusing on a holistic philosophy that values intellectual curiosity as much as moral integrity.
+                </p>
+                <div class="grid grid-cols-2 gap-8 border-t border-gray-100 pt-8">
+                    <div>
+                        <h5 class="font-bold text-black mb-2">Our Mission</h5>
+                        <p class="text-sm text-gray-500">To inspire students to become ethical leaders and lifelong learners.</p>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-black mb-2">Our Vision</h5>
+                        <p class="text-sm text-gray-500">To be the gold standard for private education in Northern Nigeria.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-gold"></div>
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800" alt="Students studying" class="shadow-2xl grayscale hover:grayscale-0 transition duration-700">
+                <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-black"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="py-24 bg-black text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl mb-4">World-Class Programs</h2>
+                <p class="text-gold tracking-widest uppercase text-sm">Tailored for every stage of development</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-10 border border-gray-800 hover:border-gold transition group">
+                    <i class="fas fa-child text-gold text-3xl mb-6"></i>
+                    <h3 class="text-2xl mb-4">Primary Years</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Focusing on foundational literacy, numeracy, and social-emotional growth through inquiry-based learning.</p>
+                    <span class="text-gold text-xs font-bold tracking-widest uppercase group-hover:underline">Explore Curriculum</span>
+                </div>
+                <div class="p-10 border border-gray-800 hover:border-gold transition group">
+                    <i class="fas fa-university text-gold text-3xl mb-6"></i>
+                    <h3 class="text-2xl mb-4">Secondary School</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Rigorous preparation for WAEC, NECO, and International certifications with a focus on critical thinking.</p>
+                    <span class="text-gold text-xs font-bold tracking-widest uppercase group-hover:underline">Explore Curriculum</span>
+                </div>
+                <div class="p-10 border border-gray-800 hover:border-gold transition group">
+                    <i class="fas fa-flask text-gold text-3xl mb-6"></i>
+                    <h3 class="text-2xl mb-4">STEM & Arts</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Specialized tracks for future engineers, doctors, and creatives featuring modern labs and studios.</p>
+                    <span class="text-gold text-xs font-bold tracking-widest uppercase group-hover:underline">Explore Curriculum</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 md:px-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl text-center mb-16">The Burricool Advantage</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-black text-gold rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <i class="fas fa-certificate text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">Expert Faculty</h4>
+                    <p class="text-sm text-gray-500">Certified teachers with international exposure.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-black text-gold rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <i class="fas fa-shield-heart text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">Safe Environment</h4>
+                    <p class="text-sm text-gray-500">Secure gated campus with 24/7 surveillance.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-black text-gold rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <i class="fas fa-laptop-code text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">Modern Curriculum</h4>
+                    <p class="text-sm text-gray-500">Integrated tech-learning and digital literacy.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-black text-gold rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl">
+                        <i class="fas fa-users text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">Community Focused</h4>
+                    <p class="text-sm text-gray-500">Strong PTA and local community engagement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl mb-12">Voices of Our Community</h2>
+            <div class="bg-white p-10 shadow-2xl rounded-sm border-b-8 border-gold">
+                <p class="text-xl italic text-gray-700 mb-8 leading-relaxed">
+                    "Enrolling my children at Burricool Academy was the best decision for their future. The teachers don't just teach subjects; they mentor students to be confident and respectful."
+                </p>
+                <div class="flex items-center justify-center gap-4">
+                    <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" alt="Parent" class="w-14 h-14 rounded-full border-2 border-gold">
+                    <div class="text-left">
+                        <h5 class="font-bold">Mrs. Chioma Okeke</h5>
+                        <p class="text-xs text-gold uppercase tracking-widest">Parent, Secondary School</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="admissions" class="py-24 bg-black text-white relative overflow-hidden">
+        <div class="absolute right-0 top-0 opacity-10">
+            <i class="fas fa-graduation-cap text-[300px]"></i>
+        </div>
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl mb-6 text-gold">Begin Your Journey</h2>
+                    <p class="text-gray-400 mb-10 leading-relaxed">
+                        Join a legacy of excellence. We are currently accepting applications for the upcoming session across all levels. Our admissions process is transparent and designed to identify potential.
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-gold mt-1"></i> <span>Download & Complete Application Form</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-gold mt-1"></i> <span>Submission of Previous Academic Records</span></li>
+                        <li class="flex items-start gap-3"><i class="fas fa-check-circle text-gold mt-1"></i> <span>Entrance Assessment & Student Interview</span></li>
+                    </ul>
+                    <a href="#" class="btn-gold px-12 py-5 inline-block rounded-sm uppercase tracking-widest text-sm">Start Your Application</a>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-10 backdrop-blur-md">
+                    <h4 class="text-xl font-bold mb-4 border-b border-gold pb-4 inline-block">Key Deadlines</h4>
+                    <div class="space-y-6 mt-6">
+                        <div>
+                            <p class="text-gold font-bold">March 15, 2026</p>
+                            <p class="text-sm text-gray-400 text-sm">Early Bird Application Deadline</p>
+                        </div>
+                        <div>
+                            <p class="text-gold font-bold">May 20, 2026</p>
+                            <p class="text-sm text-gray-400 text-sm">General Entrance Examinations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 md:px-24">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-20">
+            <div>
+                <h2 class="text-4xl mb-8">Get In Touch</h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <i class="fas fa-map-marker-alt text-gold text-xl mt-1"></i>
+                        <div>
+                            <h5 class="font-bold">Address</h5>
+                            <p class="text-gray-500">Plot 12, Phase 3, Gwagwalada Main Road,<br>Abuja, Nigeria.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fas fa-phone-alt text-gold text-xl mt-1"></i>
+                        <div>
+                            <h5 class="font-bold">Phone</h5>
+                            <p class="text-gray-500">+234 (0)8057456644</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fas fa-envelope text-gold text-xl mt-1"></i>
+                        <div>
+                            <h5 class="font-bold">Email</h5>
+                            <p class="text-gray-500"> @buhariyusuf327@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="space-y-4">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Your Name" class="w-full p-4 bg-gray-100 border-none outline-none focus:ring-2 focus:ring-gold">
+                    <input type="email" placeholder="Email Address" class="w-full p-4 bg-gray-100 border-none outline-none focus:ring-2 focus:ring-gold">
+                </div>
+                <input type="tel" placeholder="Phone Number" class="w-full p-4 bg-gray-100 border-none outline-none focus:ring-2 focus:ring-gold">
+                <textarea placeholder="Your Message" rows="5" class="w-full p-4 bg-gray-100 border-none outline-none focus:ring-2 focus:ring-gold"></textarea>
+                <button class="w-full bg-black text-white p-4 font-bold uppercase tracking-widest hover:bg-gold hover:text-black transition">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-20 pb-10 px-6 border-t border-gold/20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10 border-b border-gray-900 pb-16 mb-10">
+            <div>
+                <h2 class="text-2xl font-bold text-gold mb-2 uppercase">Burricool Academy</h2>
+                <p class="text-gray-500 text-sm">Empowering Future Leaders. Since 2026.</p>
+            </div>
+            <div class="flex space-x-12">
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-gold">Academics</a></li>
+                    <li><a href="#" class="hover:text-gold">Staff Portal</a></li>
+                    <li><a href="#" class="hover:text-gold">News</a></li>
+                </ul>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-gold">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-gold">Careers</a></li>
+                    <li><a href="#" class="hover:text-gold">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 border border-gray-800 flex items-center justify-center hover:bg-gold hover:text-black transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="w-10 h-10 border border-gray-800 flex items-center justify-center hover:bg-gold hover:text-black transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 border border-gray-800 flex items-center justify-center hover:bg-gold hover:text-black transition"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <p class="text-center text-xs text-gray-600 tracking-widest uppercase">
+            © 2026 burricooldevelopment.com — All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
